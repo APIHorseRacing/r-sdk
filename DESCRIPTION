@@ -1,0 +1,14 @@
+Package: apihorseracing
+Title: Horse Racing Results, Racecards, Form and Statistics as Data Frames
+Version: 1.0.0
+Author: Horse Racing API [aut]
+Maintainer: Horse Racing API <APIHorseRacing@users.noreply.github.com>
+Description: Horse racing results, racecards, form, pedigrees, draw bias, standard times and statistics from 37 countries since 2017 from the Horse Racing API, as data frames.
+License: MIT + file LICENSE
+URL: https://apihorseracing.com, https://github.com/APIHorseRacing/r-sdk
+BugReports: https://github.com/APIHorseRacing/r-sdk/issues
+Depends: R (>= 4.0)
+Imports: curl, jsonlite
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
